@@ -1,0 +1,32 @@
+{
+  "name": "sentinel-2.0",
+  "module": "index.ts",
+  "type": "module",
+  "private": true,
+  "devDependencies": {
+    "@types/bun": "latest",
+    "@types/express": "^5.0.6",
+    "@types/node": "^25.5.0",
+    "@types/uuid": "^11.0.0",
+    "inngest-cli": "^1.17.5",
+    "prisma": "^7.5.0"
+  },
+  "peerDependencies": {
+    "typescript": "^5"
+  },
+  "dependencies": {
+    "@ai-sdk/google": "^3.0.43",
+    "@prisma/adapter-pg": "^7.5.0",
+    "@prisma/client": "^7.5.0",
+    "ai": "^6.0.116",
+    "express": "^5.2.1",
+    "inngest": "^4.0.0",
+    "ioredis": "^5.10.0",
+    "pg": "^8.20.0",
+    "uuid": "^13.0.0",
+    "zod": "^4.3.6"
+  },
+  "trustedDependencies": [
+    "inngest-cli"
+  ]
+}
